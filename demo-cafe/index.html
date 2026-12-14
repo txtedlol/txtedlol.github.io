@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Windmill Coffee House — Sample Site</title>
+<meta name="description" content="Sample small-business website. Windmill Coffee House is a fictional business.">
+<style>
+  :root{--ink:#2a1f1a;--muted:#6f625a;--brand:#8a3b1f;--cream:#fbf4ea;--sage:#5f7a5a}
+  *{box-sizing:border-box}body{margin:0;font-family:Georgia,"Times New Roman",serif;color:var(--ink);background:var(--cream);line-height:1.6}
+  .demo{background:var(--ink);color:#fff;text-align:center;font:500 .85rem system-ui,sans-serif;padding:.4rem}
+  nav{display:flex;justify-content:space-between;align-items:center;padding:1.1rem 6vw}
+  .logo{font-size:1.35rem;font-weight:700;color:var(--brand)}
+  nav a{font-family:system-ui,sans-serif;color:var(--ink);text-decoration:none;margin-left:1.2rem;font-size:.95rem}
+  .hero{padding:3.5rem 6vw 4rem;display:grid;gap:1rem}
+  .hero h1{font-size:clamp(2.2rem,6vw,3.8rem);margin:0;line-height:1.1;max-width:14ch}
+  .hero p{font-family:system-ui,sans-serif;color:var(--muted);max-width:46ch;font-size:1.1rem;margin:0}
+  .btn{display:inline-block;width:max-content;background:var(--brand);color:#fff;font:700 1rem system-ui,sans-serif;padding:.8rem 1.3rem;border-radius:999px;text-decoration:none}
+  section{padding:3rem 6vw}h2{font-size:2rem;margin:0 0 1.4rem}
+  .menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:2rem}
+  .menu h3{font:700 .85rem system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--sage);margin:0 0 .6rem}
+  .item{display:flex;justify-content:space-between;border-bottom:1px dotted #cbb9a6;padding:.45rem 0}
+  .item span:last-child{font-family:system-ui,sans-serif}
+  .visit{background:#fff;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:2rem}
+  .visit p,.visit td{font-family:system-ui,sans-serif}.visit td{padding:.2rem 1.2rem .2rem 0}
+  footer{padding:2rem 6vw;font:400 .9rem system-ui,sans-serif;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="demo">Sample website — Windmill Coffee House is a fictional business made to show what a site could look like.</div>
+<nav><div class="logo">Windmill Coffee House</div><div><a href="#menu">Menu</a><a href="#visit">Visit</a></div></nav>
+<div class="hero">
+  <h1>Small-town coffee, made slow.</h1>
+  <p>Locally roasted beans, fresh kolaches every morning, and a big table where everybody knows your order.</p>
+  <a class="btn" href="#visit">Find us</a>
+</div>
+<section id="menu">
+  <h2>Menu</h2>
+  <div class="menu">
+    <div><h3>Coffee</h3>
+      <div class="item"><span>Drip coffee</span><span>$2.50</span></div>
+      <div class="item"><span>Latte</span><span>$4.25</span></div>
+      <div class="item"><span>Honey lavender latte</span><span>$4.75</span></div>
+      <div class="item"><span>Cold brew</span><span>$4.00</span></div></div>
+    <div><h3>Bakery</h3>
+      <div class="item"><span>Sausage &amp; cheese kolache</span><span>$2.75</span></div>
+      <div class="item"><span>Fruit kolache</span><span>$2.25</span></div>
+      <div class="item"><span>Cinnamon roll</span><span>$3.50</span></div>
+      <div class="item"><span>Breakfast burrito</span><span>$5.50</span></div></div>
+  </div>
+</section>
+<section id="visit" class="visit">
+  <div><h2>Visit</h2><p>On Main Street, downtown.<br>Free parking out back.</p><p><a class="btn" href="#">Get directions</a></p></div>
+  <div><h2>Hours</h2><table><tr><td>Mon–Fri</td><td>6:30am – 2pm</td></tr><tr><td>Saturday</td><td>7am – 1pm</td></tr><tr><td>Sunday</td><td>Closed</td></tr></table></div>
+</section>
+<footer>© Windmill Coffee House (sample) · Site by Benjamin Brenner</footer>
+</body>
+</html>
